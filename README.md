@@ -1,6 +1,6 @@
 # Hi, I'm Rui Machado
 
-Software developer who studied at Universidade de Aveiro. I mostly work in Python and JavaScript.
+I'm a software developer in Portugal. I work in PHP professionally and build my own projects mostly in Python. I studied Computer Science at Universidade de Aveiro.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/ruifcmachado/)
 
